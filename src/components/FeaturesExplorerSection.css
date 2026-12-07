@@ -1,0 +1,156 @@
+/* Pure Black Section Background (No overflow: hidden so position: sticky works) */
+.explorer-section-dark {
+  background-color: #080808;
+  padding: 100px 0 140px;
+  color: #ffffff;
+  overflow-x: clip;
+}
+
+.section-title-light {
+  color: #ffffff;
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  font-weight: 900;
+  margin-bottom: 14px;
+}
+
+.section-desc-light {
+  color: #a1a1aa;
+  font-size: 1.05rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Sticky Tab Bar pinned near top while cards stack beneath it */
+.sticky-tabs-header {
+  position: sticky;
+  top: 20px;
+  z-index: 30;
+  padding: 14px 0 24px;
+  background: linear-gradient(180deg, #080808 75%, rgba(8, 8, 8, 0) 100%);
+}
+
+.explorer-tabs-dark {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.exp-tab-dark {
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #d4d4d8;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  transition: all 0.25s ease;
+}
+
+.exp-tab-dark:hover {
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+}
+
+/* Scroll Stacking Cards Container */
+.scroll-stack-container {
+  max-width: 1080px;
+  margin: 24px auto 0;
+  display: flex;
+  flex-direction: column;
+  /* Vertical distance the user scrolls before the next card slides over */
+  gap: 32vh;
+  padding-bottom: 60px;
+}
+
+.scroll-stack-card {
+  position: sticky;
+  border-radius: 32px;
+  padding: 40px;
+  min-height: 490px;
+  box-shadow: 0 -16px 40px rgba(0, 0, 0, 0.45), 0 24px 60px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s ease;
+}
+
+.stacked-card-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 40px;
+  align-items: center;
+}
+
+/* Dynamic Image Frame */
+.stacked-card-media {
+  width: 100%;
+  height: 410px;
+  border-radius: 24px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(7, 11, 25, 0.12);
+}
+
+.stacked-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Content Side */
+.stacked-card-title {
+  font-size: 1.9rem;
+  font-weight: 900;
+  color: #070b19;
+  margin: 12px 0;
+  line-height: 1.2;
+}
+
+.stacked-card-desc {
+  color: #334155;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.exp-bullet-pastel {
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(6px);
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+}
+
+.exp-bullet-pastel strong {
+  color: #070b19;
+  font-size: 0.92rem;
+  display: block;
+}
+
+.exp-bullet-pastel p {
+  font-size: 0.85rem;
+  color: #334155;
+  margin-top: 3px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .scroll-stack-container {
+    gap: 24vh;
+  }
+
+  .stacked-card-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .stacked-card-media {
+    height: 240px;
+  }
+
+  .scroll-stack-card {
+    padding: 24px;
+    min-height: auto;
+  }
+}

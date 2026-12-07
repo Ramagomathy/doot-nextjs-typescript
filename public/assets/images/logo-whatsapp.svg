@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 185 54" fill="none">
+  <rect width="185" height="54" rx="12" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <circle cx="32" cy="27" r="12" fill="#25D366"/>
+  <path d="M27 23 C28 28, 32 31, 37 32" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="52" y="33" font-family="Inter, sans-serif" font-size="16" font-weight="800" fill="#065F46">WhatsApp</text>
+</svg>

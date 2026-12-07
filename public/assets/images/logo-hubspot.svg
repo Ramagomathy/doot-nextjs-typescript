@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 54" fill="none">
+  <rect width="180" height="54" rx="12" fill="#FFF7ED" stroke="#FED7AA"/>
+  <circle cx="34" cy="27" r="10" stroke="#FF7A59" stroke-width="3.5"/>
+  <circle cx="34" cy="12" r="3.5" fill="#FF7A59"/>
+  <circle cx="47" cy="35" r="3.5" fill="#FF7A59"/>
+  <line x1="34" y1="15" x2="34" y2="17" stroke="#FF7A59" stroke-width="3"/>
+  <text x="58" y="33" font-family="Inter, sans-serif" font-size="17" font-weight="800" fill="#1E293B">HubSpot</text>
+</svg>

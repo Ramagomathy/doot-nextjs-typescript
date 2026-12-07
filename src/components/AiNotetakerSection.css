@@ -1,0 +1,388 @@
+.notetaker-section {
+  background: radial-gradient(circle at 18% 18%, #4c1d95 0%, #311068 48%, #1a063b 100%);
+  color: #f8fafc;
+  padding: 5rem 1.5rem;
+  overflow: hidden;
+}
+
+.two-col {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.72fr 1.28fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+/* --- LEFT HALF: Compact Image --- */
+.left-img-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.compact-notetaker-img {
+  width: 100%;
+  max-width: 330px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow:
+    0 20px 44px rgba(8, 2, 22, 0.55),
+    0 0 0 1px rgba(233, 213, 255, 0.22);
+  display: block;
+}
+
+/* --- RIGHT HALF: Copy + Auto-Moving Carousel --- */
+.right-panel {
+  min-width: 0;
+}
+
+.eyebrow-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: rgba(251, 191, 36, 0.16);
+  border: 1px solid rgba(251, 191, 36, 0.42);
+  color: #fde68a;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  margin-bottom: 0.85rem;
+}
+
+.section-title-light {
+  margin: 0 0 0.65rem;
+  font-size: clamp(1.85rem, 3vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.15;
+  color: #ffffff;
+}
+
+.section-desc-light {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.55;
+  color: #e9d5ff;
+  max-width: 680px;
+}
+
+.carousel-track-window {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 18px;
+  margin-top: 1.35rem;
+}
+
+.carousel-slider {
+  display: flex;
+  width: 100%;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.carousel-slide {
+  flex: 0 0 100%;
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.square-pair-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem;
+  min-width: 0;
+}
+
+/* High-contrast deep midnight-indigo square cards against royal violet */
+.feature-tile-card {
+  min-width: 0;
+  background: linear-gradient(165deg, #120628 0%, #090317 100%);
+  border: 1px solid rgba(233, 213, 255, 0.22);
+  border-radius: 18px;
+  padding: 1rem;
+  box-shadow: 0 16px 34px rgba(8, 2, 22, 0.45);
+}
+
+.square-feature-tile {
+  aspect-ratio: 1.15 / 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.tile-top-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.tile-badge {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+}
+
+.tile-header h3 {
+  margin: 0.3rem 0 0.3rem;
+  font-size: 1.12rem;
+  color: #ffffff;
+}
+
+.tile-header p {
+  margin: 0 0 0.75rem;
+  font-size: 0.84rem;
+  line-height: 1.42;
+  color: #ddd6fe;
+}
+
+/* --- FEATURE ANIMATIONS --- */
+.anim-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  padding: 0 0.45rem;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* 1. Moving Audio Wave Symbol */
+.mini-wave {
+  display: inline-flex;
+  align-items: center;
+  gap: 2.5px;
+  height: 16px;
+}
+
+.mini-wave i {
+  display: block;
+  width: 3px;
+  height: 14px;
+  border-radius: 999px;
+  background: #fbbf24;
+  animation: waveBounce 0.9s ease-in-out infinite;
+}
+
+.mini-wave i:nth-child(2) { animation-delay: 0.15s; }
+.mini-wave i:nth-child(3) { animation-delay: 0.3s; }
+.mini-wave i:nth-child(4) { animation-delay: 0.45s; }
+
+@keyframes waveBounce {
+  0%, 100% { transform: scaleY(0.35); opacity: 0.65; }
+  50% { transform: scaleY(1); opacity: 1; }
+}
+
+/* 2. Handshake Animation */
+.handshake-glyph {
+  font-size: 0.92rem;
+  display: inline-block;
+  transform-origin: center;
+  animation: handshakeRock 1.8s ease-in-out infinite;
+}
+
+@keyframes handshakeRock {
+  0%, 100% { transform: rotate(0deg) scale(1); }
+  25% { transform: rotate(-12deg) scale(1.08); }
+  50% { transform: rotate(10deg) scale(1.08); }
+  75% { transform: rotate(-6deg) scale(1.04); }
+}
+
+/* 3. Writing Animation */
+.write-badge {
+  gap: 0.25rem;
+}
+
+.writing-glyph {
+  font-size: 0.85rem;
+  display: inline-block;
+  animation: penWrite 1.5s ease-in-out infinite;
+}
+
+.writing-line {
+  width: 14px;
+  height: 2px;
+  border-radius: 999px;
+  background: #f472b6;
+  transform-origin: left;
+  animation: lineDraw 1.5s ease-in-out infinite;
+}
+
+@keyframes penWrite {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  50% { transform: translate(2px, -2px) rotate(-8deg); }
+}
+
+@keyframes lineDraw {
+  0%, 100% { transform: scaleX(0.35); opacity: 0.5; }
+  50% { transform: scaleX(1); opacity: 1; }
+}
+
+/* 4. Offline Recording Animation */
+.offline-badge {
+  position: relative;
+  overflow: visible;
+}
+
+.offline-glyph {
+  font-size: 0.85rem;
+  display: inline-block;
+  animation: offlineFloat 2.2s ease-in-out infinite;
+}
+
+.offline-ring {
+  position: absolute;
+  inset: -3px;
+  border-radius: 10px;
+  border: 1.5px solid rgba(192, 132, 252, 0.65);
+  animation: offlinePulse 2.2s ease-out infinite;
+}
+
+@keyframes offlineFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-2px); }
+}
+
+@keyframes offlinePulse {
+  0% { transform: scale(0.95); opacity: 0.85; }
+  100% { transform: scale(1.22); opacity: 0; }
+}
+
+/* --- Example Cards inside Carousel --- */
+.promises-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.65rem;
+}
+
+.promise-box,
+.example-card {
+  background: #1b0b3b;
+  border-radius: 12px;
+  padding: 0.75rem;
+  border: 1px solid rgba(216, 180, 254, 0.22);
+}
+
+.promise-box.owe-you { border-color: rgba(52, 211, 153, 0.55); }
+.promise-box.owe-them { border-color: rgba(251, 191, 36, 0.55); }
+
+.promise-label {
+  display: block;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: #34d399;
+  margin-bottom: 0.25rem;
+}
+
+.owe-them .promise-label { color: #fbbf24; }
+.promise-label.blue { color: #f472b6; }
+
+.promise-box strong,
+.example-card strong {
+  display: block;
+  font-size: 0.82rem;
+  color: #ffffff;
+}
+
+.promise-box small,
+.example-card small {
+  display: block;
+  font-size: 0.7rem;
+  color: #c4b5fd;
+  margin-top: 0.18rem;
+}
+
+.pill-btn {
+  display: inline-block;
+  margin-top: 0.45rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+}
+
+.pill-btn.green { background: #34d399; color: #052e16; }
+.pill-btn.amber { background: #fbbf24; color: #2e1065; }
+
+.example-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+}
+
+.rec-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #fb7185;
+  box-shadow: 0 0 8px #fb7185;
+  flex-shrink: 0;
+}
+
+.timer-badge,
+.sync-status {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #6ee7b7;
+  white-space: nowrap;
+}
+
+.offline-chip {
+  font-size: 0.68rem;
+  font-weight: 700;
+  background: rgba(192, 132, 252, 0.2);
+  color: #e9d5ff;
+  padding: 0.22rem 0.5rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.mini-bullets {
+  margin: 0.3rem 0 0;
+  padding-left: 1rem;
+  font-size: 0.74rem;
+  color: #f3e8ff;
+  line-height: 1.4;
+}
+
+.carousel-dots {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.9rem;
+}
+
+.c-dot {
+  height: 5px;
+  width: 24px;
+  border-radius: 999px;
+  border: none;
+  background: rgba(233, 213, 255, 0.28);
+  transition: all 0.3s ease;
+}
+
+.c-dot.active {
+  width: 44px;
+  background: #fbbf24;
+}
+
+@media (max-width: 960px) {
+  .two-col,
+  .square-pair-grid,
+  .promises-split {
+    grid-template-columns: 1fr;
+  }
+
+  .compact-notetaker-img {
+    max-width: 290px;
+  }
+
+  .square-feature-tile {
+    aspect-ratio: auto;
+  }
+}

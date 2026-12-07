@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 54" fill="none">
+  <rect width="180" height="54" rx="12" fill="#FFF7ED" stroke="#FDBA74"/>
+  <path d="M32 15 V39 M20 27 H44 M23.5 18.5 L40.5 35.5 M40.5 18.5 L23.5 35.5" stroke="#FF4F00" stroke-width="3.2" stroke-linecap="round"/>
+  <text x="56" y="33" font-family="Inter, sans-serif" font-size="17" font-weight="800" fill="#0F172A">zapier</text>
+</svg>

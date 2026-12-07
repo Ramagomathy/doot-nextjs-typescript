@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 54" fill="none">
+  <rect width="180" height="54" rx="12" fill="#FEF2F2" stroke="#FECACA"/>
+  <rect x="20" y="16" width="18" height="22" rx="3" fill="#E42527"/>
+  <rect x="35" y="16" width="18" height="22" rx="3" fill="#009E49"/>
+  <rect x="50" y="16" width="18" height="22" rx="3" fill="#0072CE"/>
+  <rect x="65" y="16" width="18" height="22" rx="3" fill="#F9B21D"/>
+  <text x="94" y="33" font-family="Inter, sans-serif" font-size="16" font-weight="800" fill="#0F172A">ZOHO</text>
+</svg>

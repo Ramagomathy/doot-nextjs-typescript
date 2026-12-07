@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 54" fill="none">
+  <rect width="180" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <circle cx="32" cy="27" r="12" fill="#017737"/>
+  <text x="32" y="32" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" font-weight="900" fill="#FFFFFF">p</text>
+  <text x="54" y="33" font-family="Inter, sans-serif" font-size="17" font-weight="800" fill="#064E3B">pipedrive</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 420" fill="none">
+  <rect width="580" height="420" rx="24" fill="#ECFDF5"/>
+  <circle cx="480" cy="340" r="110" fill="#10B981" fill-opacity="0.16"/>
+  <circle cx="100" cy="80" r="80" fill="#1D4ED8" fill-opacity="0.1"/>
+  <!-- Paper Card Being Scanned -->
+  <rect x="115" y="54" width="350" height="196" rx="16" fill="#0B132B"/>
+  <rect x="135" y="74" width="310" height="156" rx="10" fill="#FFFFFF"/>
+  <text x="158" y="112" font-family="Inter, sans-serif" font-size="16" font-weight="800" fill="#0B132B">HARBOR FOODS</text>
+  <text x="158" y="134" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1D4ED8">Robert Dsouza · VP Supply</text>
+  <text x="158" y="158" font-family="Inter, sans-serif" font-size="11" fill="#475569">robert@harborfoods.in · +91 98201 44510</text>
+  <text x="158" y="178" font-family="Inter, sans-serif" font-size="11" fill="#475569">Mumbai &amp; Bengaluru</text>
+  <!-- Scan Reticle Corners -->
+  <path d="M128 96 V68 H156" stroke="#10B981" stroke-width="4" stroke-linecap="round"/>
+  <path d="M452 96 V68 H424" stroke="#10B981" stroke-width="4" stroke-linecap="round"/>
+  <path d="M128 208 V236 H156" stroke="#10B981" stroke-width="4" stroke-linecap="round"/>
+  <path d="M452 208 V236 H424" stroke="#10B981" stroke-width="4" stroke-linecap="round"/>
+  <!-- Laser Line -->
+  <line x1="122" y1="150" x2="458" y2="150" stroke="#10B981" stroke-width="3"/>
+  <rect x="122" y="142" width="336" height="16" fill="#10B981" fill-opacity="0.22"/>
+
+  <!-- Extracted Smart Contact Pill -->
+  <rect x="85" y="274" width="410" height="106" rx="18" fill="#FFFFFF" stroke="#10B981" stroke-width="2"/>
+  <circle cx="132" cy="327" r="24" fill="#10B981"/>
+  <text x="132" y="333" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" font-weight="800" fill="#FFF">✓</text>
+  <text x="172" y="312" font-family="Inter, sans-serif" font-size="14" font-weight="800" fill="#0B132B">Saved with Location &amp; Context</text>
+  <text x="172" y="333" font-family="Inter, sans-serif" font-size="11.5" fill="#1D4ED8" font-weight="600">📍 BIEC Expo Hall 2, Bengaluru · 4 fields auto-filled</text>
+  <rect x="172" y="344" width="110" height="22" rx="11" fill="#FEF3C7"/>
+  <text x="227" y="359" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="700" fill="#B45309">Tag: Expo Lead</text>
+  <rect x="292" y="344" width="128" height="22" rx="11" fill="#DBEAFE"/>
+  <text x="356" y="359" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="700" fill="#1D4ED8">Zero typing needed</text>
+</svg>

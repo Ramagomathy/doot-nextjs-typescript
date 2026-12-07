@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 430" fill="none">
+  <rect width="600" height="430" rx="24" fill="#0B132B"/>
+  <circle cx="110" cy="90" r="100" fill="#1D4ED8" fill-opacity="0.3"/>
+  <circle cx="500" cy="340" r="110" fill="#F59E0B" fill-opacity="0.18"/>
+  <!-- Top Audio Recorder Bar -->
+  <rect x="44" y="38" width="512" height="74" rx="18" fill="#152246" stroke="#3B82F6" stroke-opacity="0.5"/>
+  <circle cx="84" cy="75" r="18" fill="#EF4444" fill-opacity="0.2"/>
+  <circle cx="84" cy="75" r="8" fill="#EF4444"/>
+  <text x="114" y="71" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Client Lunch · Anna &amp; Robert</text>
+  <text x="114" y="89" font-family="Inter, sans-serif" font-size="10.5" fill="#93C5FD">Consent verified · Recording in room (Works offline)</text>
+  <!-- Waveform bars -->
+  <g fill="#10B981">
+    <rect x="405" y="63" width="4" height="24" rx="2"/>
+    <rect x="415" y="55" width="4" height="40" rx="2"/>
+    <rect x="425" y="67" width="4" height="16" rx="2"/>
+    <rect x="435" y="51" width="4" height="48" rx="2"/>
+    <rect x="445" y="60" width="4" height="30" rx="2"/>
+    <rect x="455" y="54" width="4" height="42" rx="2"/>
+    <rect x="465" y="65" width="4" height="20" rx="2"/>
+    <rect x="475" y="58" width="4" height="34" rx="2"/>
+  </g>
+  <text x="500" y="79" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#34D399">19:42</text>
+
+  <!-- Summary Card -->
+  <rect x="44" y="130" width="512" height="114" rx="18" fill="#111C38" stroke="#1E3A8A"/>
+  <text x="68" y="160" font-family="Inter, sans-serif" font-size="11" font-weight="800" fill="#60A5FA" letter-spacing="1">AI SUMMARY · 4 KEY BULLETS</text>
+  <text x="68" y="184" font-family="Inter, sans-serif" font-size="12" fill="#E2E8F0">• Harbor Foods expanding to 14 South India hubs in Q1</text>
+  <text x="68" y="205" font-family="Inter, sans-serif" font-size="12" fill="#E2E8F0">• Needs custom QR packaging pilot for 45 field reps</text>
+  <text x="68" y="226" font-family="Inter, sans-serif" font-size="12" fill="#E2E8F0">• Decision maker: Priya Nair joins Friday demo call</text>
+
+  <!-- Two-way Promises -->
+  <rect x="44" y="262" width="246" height="128" rx="18" fill="#064E3B" fill-opacity="0.55" stroke="#10B981"/>
+  <text x="66" y="290" font-family="Inter, sans-serif" font-size="11" font-weight="800" fill="#6EE7B7">YOU OWE (DETECTED)</text>
+  <text x="66" y="316" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">Send Q1 Pilot Quotation</text>
+  <text x="66" y="338" font-family="Inter, sans-serif" font-size="11" fill="#A7F3D0">Due: Friday, 10:00 AM</text>
+  <rect x="66" y="352" width="118" height="24" rx="12" fill="#10B981"/>
+  <text x="125" y="368" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="700" fill="#0B132B">Reminder Set ✓</text>
+
+  <rect x="310" y="262" width="246" height="128" rx="18" fill="#1E3A8A" fill-opacity="0.55" stroke="#F59E0B"/>
+  <text x="332" y="290" font-family="Inter, sans-serif" font-size="11" font-weight="800" fill="#FCD34D">THEY OWE (DETECTED)</text>
+  <text x="332" y="316" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">Share Brand Logo &amp; Specs</text>
+  <text x="332" y="338" font-family="Inter, sans-serif" font-size="11" fill="#FDE68A">From: Robert Dsouza</text>
+  <rect x="332" y="352" width="128" height="24" rx="12" fill="#F59E0B"/>
+  <text x="396" y="368" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="700" fill="#0B132B">Nudge Ready →</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 420" fill="none">
+  <rect width="580" height="420" rx="24" fill="#EEF4FF"/>
+  <circle cx="490" cy="85" r="95" fill="#1D4ED8" fill-opacity="0.12"/>
+  <circle cx="90" cy="340" r="95" fill="#10B981" fill-opacity="0.14"/>
+  <!-- User Query Bubble -->
+  <rect x="150" y="38" width="386" height="54" rx="20" fill="#0B132B"/>
+  <text x="176" y="70" font-family="Inter, sans-serif" font-size="13.5" font-weight="600" fill="#FFFFFF">“Who was the food company person from the expo?”</text>
+
+  <!-- AI Response Card -->
+  <rect x="44" y="114" width="492" height="266" rx="22" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="2"/>
+  <rect x="68" y="136" width="142" height="26" rx="13" fill="#DBEAFE"/>
+  <text x="139" y="153" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="800" fill="#1D4ED8">✦ ASK AI · YOUR DATA</text>
+
+  <text x="68" y="188" font-family="Inter, sans-serif" font-size="13" fill="#334155">You met <tspan font-weight="800" fill="#0B132B">Robert Dsouza</tspan> at <tspan font-weight="700" fill="#1D4ED8">Bengaluru Food Expo</tspan>.</text>
+  <text x="68" y="208" font-family="Inter, sans-serif" font-size="12.5" fill="#64748B">Note: “Wants a product demo for 45 field reps; prefers mornings.”</text>
+
+  <!-- Embedded Contact Result -->
+  <rect x="68" y="228" width="444" height="128" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <circle cx="110" cy="274" r="24" fill="#1D4ED8"/>
+  <text x="110" y="280" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="800" fill="#FFF">RD</text>
+  <text x="148" y="268" font-family="Inter, sans-serif" font-size="15" font-weight="800" fill="#0B132B">Robert Dsouza</text>
+  <text x="148" y="287" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#10B981">VP Supply · Harbor Foods</text>
+
+  <!-- Action Pills -->
+  <rect x="88" y="312" width="96" height="30" rx="15" fill="#10B981"/>
+  <text x="136" y="331" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFF">WhatsApp</text>
+
+  <rect x="194" y="312" width="84" height="30" rx="15" fill="#1D4ED8"/>
+  <text x="236" y="331" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFF">Call</text>
+
+  <rect x="288" y="312" width="110" height="30" rx="15" fill="#F59E0B"/>
+  <text x="343" y="331" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#0B132B">Draft Note</text>
+</svg>
