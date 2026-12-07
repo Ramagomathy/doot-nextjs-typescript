@@ -3,7 +3,11 @@ import React, { useState, useEffect, useRef } from 'react';
 import Reveal from './Reveal';
 import './AiNotetakerSection.css';
 
-function FeatureIcon({ type }) {
+type KnownFeatureIconType = 'promises' | 'summary' | 'offline' | 'record';
+type FeatureIconType = KnownFeatureIconType | (string & {});
+
+
+function FeatureIcon({ type }: { type: FeatureIconType }) {
   if (type === 'record') {
     return (
       <span className="anim-badge wave-badge" aria-hidden="true">
