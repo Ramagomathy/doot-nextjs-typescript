@@ -193,18 +193,48 @@ export default function ShareScanSection() {
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
+    let progressFrame = 0;
     let animationFrame = 0;
     let lastScrollIndex: number | null = null;
+    let targetProgress = 0;
+    let displayedProgress = 0;
+
+    const animateStackProgress = () => {
+      const deckStage = deckStageRef.current;
+      if (!deckStage) {
+        animationFrame = 0;
+        return;
+      }
+
+      displayedProgress += (targetProgress - displayedProgress) * 0.28;
+      if (Math.abs(targetProgress - displayedProgress) < 0.001) {
+        displayedProgress = targetProgress;
+      }
+
+      deckStage.style.setProperty('--scroll-stack-opacity', `${displayedProgress}`);
+      deckStage.style.setProperty(
+        '--scroll-stack-transform',
+        `translate3d(${22 * displayedProgress}px, ${-18 * displayedProgress}px, 0) rotate(${4.4 * displayedProgress}deg)`
+      );
+
+      if (displayedProgress !== targetProgress) {
+        animationFrame = requestAnimationFrame(animateStackProgress);
+      } else {
+        animationFrame = 0;
+      }
+    };
+
     const updateScrollProgress = () => {
-      cancelAnimationFrame(animationFrame);
-      animationFrame = requestAnimationFrame(() => {
+      if (progressFrame) return;
+      progressFrame = requestAnimationFrame(() => {
+        progressFrame = 0;
         const scrollStory = scrollStoryRef.current;
-        const deckStage = deckStageRef.current;
-        if (!scrollStory || !deckStage) return;
+        if (!scrollStory) return;
 
         const storyRect = scrollStory.getBoundingClientRect();
         const scrollDistance = Math.max(scrollStory.offsetHeight - window.innerHeight, 1);
         const progress = Math.min(1, Math.max(0, -storyRect.top / scrollDistance));
+        targetProgress = progress;
         const nextIndex = Math.min(
           SHARE_CARDS.length - 1,
           Math.floor(progress * SHARE_CARDS.length)
@@ -219,11 +249,7 @@ export default function ShareScanSection() {
           setIsSwiping(false);
         }
 
-        deckStage.style.setProperty('--scroll-stack-opacity', `${progress}`);
-        deckStage.style.setProperty(
-          '--scroll-stack-transform',
-          `translate3d(${22 * progress}px, ${-18 * progress}px, 0) rotate(${4.4 * progress}deg)`
-        );
+        if (!animationFrame) animateStackProgress();
       });
     };
 
@@ -232,6 +258,7 @@ export default function ShareScanSection() {
     window.addEventListener('resize', updateScrollProgress);
 
     return () => {
+      cancelAnimationFrame(progressFrame);
       cancelAnimationFrame(animationFrame);
       window.removeEventListener('scroll', updateScrollProgress);
       window.removeEventListener('resize', updateScrollProgress);

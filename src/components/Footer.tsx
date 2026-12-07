@@ -10,7 +10,7 @@ export default function Footer() {
             <div className="brand" style={{ marginBottom: '14px' }}>
               <div className="brand-icon">
                 <Image
-                  src="/assets/images/logo.png"
+                  src="/assets/images/doot-icon.png"
                   alt="Doot Logo"
                   width={32}
                   height={32}
