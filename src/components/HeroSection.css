@@ -10,23 +10,6 @@
   perspective: 1400px;
 }
 
-.hero-stage-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  flex-wrap: wrap;
-  position: relative;
-  z-index: 5;
-  margin-bottom: 14px;
-}
-
-.tap-hint {
-  color: #1d4ed8;
-  font-size: 0.8rem;
-  font-weight: 700;
-}
-
 .phone-scene {
   min-height: 720px;
   position: relative;
@@ -1356,9 +1339,6 @@
     font-size: 0.6rem;
   }
 
-  .hero-stage-top {
-    justify-content: center;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {

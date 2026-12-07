@@ -4,7 +4,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import Reveal from './Reveal';
-import { ROLES, RoleKey } from '@/data/dootData';
 
 import {
   QrCode,
@@ -102,11 +101,9 @@ const coverImages: Record<string, string> = {
 
 export default function HeroSection() {
   const heroSectionRef = useRef<HTMLElement>(null);
-  const [activeRole, setActiveRole] = useState<RoleKey>('founder');
   const [activeFeature, setActiveFeature] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
 
-  const currentRole = ROLES[activeRole];
   const currentFeature = FEATURES[activeFeature];
   const FeatureIcon = currentFeature.icon;
 
@@ -145,10 +142,7 @@ export default function HeroSection() {
     };
   }, []);
 
-  const profileImage =
-  activeRole === 'founder'
-    ? '/assets/images/ravi.jpg'
-    : '/assets/images/sana.jpg';
+  const profileImage = '/assets/images/ravi.jpg';
 
 const coverImage =
   coverImages[currentFeature.id] || '/assets/images/event.jpg';
@@ -261,24 +255,6 @@ const coverImage =
 
         {/* RIGHT: INTERACTIVE APP PREVIEW */}
         <Reveal className="hero-stage">
-
-          <div className="hero-stage-top">
-            <div className="role-switcher" aria-label="Switch active card role">
-              {(['founder', 'speaker'] as RoleKey[]).map((roleKey) => (
-                <button
-                  key={roleKey}
-                  type="button"
-                  className={`role-btn ${activeRole === roleKey ? 'active' : ''}`}
-                  onClick={() => setActiveRole(roleKey)}
-                >
-                  {ROLES[roleKey].label}
-                </button>
-              ))}
-            </div>
-
-            <span className="tap-hint">Tap to switch roles</span>
-          </div>
-
           <div
             className="phone-scene"
             onMouseEnter={() => setIsPaused(true)}
@@ -290,7 +266,7 @@ const coverImage =
             <div className="phone-orbit orbit-two" />
             <div className="phone-glow" />
 
-            {/* LEFT FLOATING NOTIFICATION */}
+            {/* CONTACT CAPTURE NOTIFICATION */}
             <div className="floating-notification notification-captured">
               <div
                 className="notification-icon"
@@ -373,7 +349,7 @@ const coverImage =
     <div className="profile-avatar">
       <Image
         src={profileImage}
-        alt={activeRole === 'founder' ? 'Mathew' : 'Sarah Williams'}
+        alt="Mathew"
         fill
         sizes="64px"
         className="profile-avatar-image"
@@ -387,15 +363,11 @@ const coverImage =
   <div className="profile-information">
 
     <strong>
-      {activeRole === 'founder'
-        ? 'Mathew'
-        : 'Sarah Williams'}
+      Mathew
     </strong>
 
     <span>
-      {activeRole === 'founder'
-        ? 'FOUNDER & ENTREPRENEUR'
-        : 'SPEAKER & CONSULTANT'}
+      FOUNDER &amp; ENTREPRENEUR
     </span>
 
     <small>

@@ -333,32 +333,6 @@ body {
   position: relative;
 }
 
-.role-switcher {
-  display: inline-flex;
-  background: var(--ink-navy);
-  padding: 5px;
-  border-radius: 999px;
-  margin-bottom: 16px;
-  box-shadow: var(--shadow-soft);
-}
-
-.role-btn {
-  padding: 8px 16px;
-  border-radius: 999px;
-  border: none;
-  background: transparent;
-  color: #94A3B8;
-  font-weight: 700;
-  font-size: 0.82rem;
-  cursor: pointer;
-  transition: all 0.25s;
-}
-
-.role-btn.active {
-  background: var(--doot-amber);
-  color: var(--black-void);
-}
-
 .hero-visual-wrapper {
   position: relative;
   border-radius: var(--radius-lg);
